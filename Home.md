@@ -1,12 +1,17 @@
 # Agri Management App
 
-A Frappe app designed to manage agricultural processes including fertilizer scheduling and plantation management.
+**Agri Management** is a custom Frappe application designed to streamline and manage agricultural operations. It includes features like plantation tracking, fertilizer planning, and calendar-based fertilizer event management.
+
+---
 
 ## Features
 
-- **Fertilizer Event Doctype:** Manage fertilizer application records.
-- **Plantation Master:** Track plantation details with a custom button to quickly create fertilizer events.
-- **Calendar View:** Visualize fertilizer events using a custom calendar interface (`fertilizer_event_calendar.js`).
+- **Plantation Master** with an integrated button to create fertilizer records.
+- **Fertilizer Event Doctype** with calendar view support for visual scheduling.
+- **Fertilizer Plan** as a child table to manage fertilizer schedules within master records.
+- User-friendly structure for managing farms, crops, plantations, and fertilization activities.
+
+---
 
 ## Doctypes
 
@@ -14,13 +19,28 @@ A Frappe app designed to manage agricultural processes including fertilizer sche
   Manage details related to farms.
 
 - **Crop Master**  
-  Manage crop varieties and related info.
+  Manage crop varieties and related information.
+
+- **Plantation Master**  
+  Track plantation details with the ability to directly create linked fertilizer events.
+
+- **Fertilizer Event**  
+  Record and track fertilizer application schedules, viewable in a calendar format.
 
 - **Fertilizer Plan** *(Child Doctype)*  
   Used as a child table inside **Crop Master** and **Plantation Master** to plan fertilizer schedules.
 
-- **Plantation Master**  
-  Manage plantation details with quick access to fertilizer events.
+---
 
-- **Fertilizer Event**  
-  Record and track fertilizer events to show in calendar view.
+## Calendar View
+
+The `Fertilizer Event` doctype includes a custom calendar view using `fertilizer_event_calendar.js`, allowing users to visualize fertilizer application timelines efficiently.
+
+---
+
+## Installation
+
+1. Clone the app into your bench instance:
+   ```bash
+   cd frappe-bench/apps
+   git clone <your-repo-url> agri_management
