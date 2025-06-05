@@ -43,4 +43,4 @@ The `Fertilizer Event` doctype includes a custom calendar view using `fertilizer
 1. Clone the app into your bench instance:
    ```bash
    cd frappe-bench/apps
-   git clone <your-repo-url> agri_management
+   git clone https://github.com/Apeksha-Raut/agri_management.git
