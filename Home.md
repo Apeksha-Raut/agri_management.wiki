@@ -23,4 +23,4 @@ A Frappe app designed to manage agricultural processes including fertilizer sche
   Manage plantation details with quick access to fertilizer events.
 
 - **Fertilizer Event**  
-  Record and track fertilizer application events.
+  Record and track fertilizer events to show in calendar view.
