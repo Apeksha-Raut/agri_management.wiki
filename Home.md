@@ -16,8 +16,8 @@ A Frappe app designed to manage agricultural processes including fertilizer sche
 - **Crop Master**  
   Manage crop varieties and related info.
 
-- **Fertilizer Plan**  
-  Plan fertilizer schedules for crops and plantations.
+- **Fertilizer Plan** *(Child Doctype)*  
+  Used as a child table inside **Crop Master** and **Plantation Master** to plan fertilizer schedules.
 
 - **Plantation Master**  
   Manage plantation details with quick access to fertilizer events.
