@@ -38,9 +38,15 @@ The `Fertilizer Event` doctype includes a custom calendar view using `fertilizer
 
 ---
 
+## Workspace
+
+A dedicated **Agriculture Management** Workspace is included, organizing links to all related doctypes (Farm Master, Crop Master, Plantation Master, Fertilizer Event) along with a shortcut to the calendar view, enhancing accessibility and productivity.
+
+---
+
 ## Installation
 
-1. Clone the app into your bench instance:
+1. To get the app into your bench instance:
    ```bash
    cd frappe-bench
    bench get-app https://github.com/Apeksha-Raut/agri_management.git
