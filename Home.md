@@ -53,5 +53,5 @@ A dedicated **Agriculture Management** Workspace is included, organizing links t
   
 2. To install the app into your site
    ```bash
-   bench --site sitename install-app agri_management
+   bench --site [site-name] install-app agri_management
 
