@@ -50,3 +50,8 @@ A dedicated **Agriculture Management** Workspace is included, organizing links t
    ```bash
    cd frappe-bench
    bench get-app https://github.com/Apeksha-Raut/agri_management.git
+  
+2. To install the app into your site
+   ```bash
+   bench --site sitename install-app agri_management
+
